@@ -1,0 +1,5 @@
+Options -Indexes
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+RedirectMatch 404 ^/(app|bootstrap|config|database|resources|routes|storage|tests|vendor)/.*$
